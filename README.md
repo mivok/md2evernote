@@ -54,3 +54,9 @@ If you wish, you can use bundler instead:
 
     bundle
     bundle exec ./md2evernote.rb ~/path/to/your/markdown/files/*.md
+
+## Requirements
+
+```bash
+bundle install
+

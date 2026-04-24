@@ -1,5 +1,6 @@
 #!/usr/bin/env ruby
 require 'kramdown'
+require 'kramdown-parser-gfm'
 require 'rexml/document'
 require_relative 'kramdown_evernote_html'
 
